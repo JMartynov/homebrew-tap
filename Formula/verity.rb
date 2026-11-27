@@ -3,9 +3,9 @@ class Verity < Formula
 
   desc "Deterministic SAST, DAST, and runtime query guard for Model Context Protocol (MCP) servers"
   homepage "https://github.com/JMartynov/verityredteam-free"
-  url "https://files.pythonhosted.org/packages/4d/04/be16ee1168f1c6dd69dcf2d21ea8c98b4047b1c54be174480d479f2d99d9/verity_redteam_core-0.2.1.tar.gz"
-  sha256 "535afe46dd0b18999efc34257434be5d84daecb457e42f2ff92c6faf537dd0db"
-  version "0.2.1"
+  url "https://files.pythonhosted.org/packages/b6/a1/9fb196fd5edd0d2f2c5ce3eb545e30369bfd0d4570c16892f23439e9af84/verity_redteam_core-0.2.2.tar.gz"
+  sha256 "1194dc833ccd69da2b3eca30311a66659543332e8fed4fc6a99aefe7ce32b652"
+  version "0.2.2"
   license "Apache-2.0"
 
   depends_on "libyaml"
