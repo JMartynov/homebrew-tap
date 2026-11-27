@@ -47,13 +47,13 @@ class Verity < Formula
   end
 
   resource "mcp-fingerprints" do
-    url "https://files.pythonhosted.org/packages/00/27/4d3c9f83499879c1fabc8c99e4dcf23cf43f9dd64e335cb30fd8d348eed9/mcp_fingerprints-1.4.12.tar.gz"
-    sha256 "54383fa98e541a2d0b36ca2823fd7cd959fa91335a0c31518be85db3958e3d22"
+    url "https://files.pythonhosted.org/packages/17/da/31d4d20f863d039f9e2a568f6362ed65381a4423be9b150595c1bd1af5b0/mcp_fingerprints-1.4.22.tar.gz"
+    sha256 "3a1e2b93e17d10f8c9383dbb3273af6d24ffbf4efc332ccf2d43f138a8c19741"
   end
 
   resource "mcp-vulnerabilities" do
-    url "https://files.pythonhosted.org/packages/9b/a5/93ef4475d294ad85f31f0eda9698d38fc80b4e7b8c83e8cb8051d1dde9a0/mcp_vulnerabilities-1.7.22.tar.gz"
-    sha256 "b8d7a5b8b5b7f9062e5f3d9b72c50bbc2fe52ad71938acd8deacb799a7931467"
+    url "https://files.pythonhosted.org/packages/ed/03/2b3bed286ab269dbac044a57cb4dec66eaf09cc8aa64a7f7dbff45b904b6/mcp_vulnerabilities-1.7.48.tar.gz"
+    sha256 "f3fd539506434c76eb8edb98331bb8092acc6ba0da300bb6aaeb8bd7a4ec5286"
   end
 
   resource "mdurl" do
