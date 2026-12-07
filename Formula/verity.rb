@@ -3,9 +3,9 @@ class Verity < Formula
 
   desc "Deterministic SAST, DAST, and runtime query guard for Model Context Protocol (MCP) servers"
   homepage "https://github.com/JMartynov/verityredteam-free"
-  url "https://files.pythonhosted.org/packages/38/07/f59fce458d97d7c44b41f0d9782ad3b3655ca8a069bd6282314e52ebeb97/verity_redteam_core-0.2.17.tar.gz"
-  sha256 "852011f22733f53603630ecfd2de790c27ee40c446c705096db8397ef5e61801"
-  version "0.2.17"
+  url "https://files.pythonhosted.org/packages/0c/f4/e19539699709202173e3996aa84f92d757254d1cc08be5154f00cb008db6/verity_redteam_core-0.2.18.tar.gz"
+  sha256 "a34cf7b3584c915930393d5de71651a64926730b78db94edaa8b85cc083669fd"
+  version "0.2.18"
   license "Apache-2.0"
 
   depends_on "libyaml"
@@ -47,13 +47,13 @@ class Verity < Formula
   end
 
   resource "mcp-fingerprints" do
-    url "https://files.pythonhosted.org/packages/d6/7c/0a00158021d08ec316b0b15ef72f5c88f106db88e048f7d5e4d62d582657/mcp_fingerprints-1.4.31.tar.gz"
-    sha256 "66095eb6ee1f259479e8eeace62309f608d250099313050042807f46b96627be"
+    url "https://files.pythonhosted.org/packages/b0/5e/aecaa13a43d42f4a849a11ef9516efbbfea36818e9b5e0add130da1f124e/mcp_fingerprints-1.4.32.tar.gz"
+    sha256 "80777b0fc5575ded3ffd256ece05b0e5e136be392f67a65fc7a41dcee117d835"
   end
 
   resource "mcp-vulnerabilities" do
-    url "https://files.pythonhosted.org/packages/a6/59/e08c51a356c1cc6ae0876d2180229e27151e9fbdd68a058dbd0918421557/mcp_vulnerabilities-1.7.67.tar.gz"
-    sha256 "2d3f39df52a7e394040c3f7d2f72c883fb49e38f99728239d846009549a9db6c"
+    url "https://files.pythonhosted.org/packages/d8/3c/c92290f0cbd0a9139e5a11c2705570409f9b41547128ddc9380c6ef0a881/mcp_vulnerabilities-1.7.74.tar.gz"
+    sha256 "350e00bbbf918e23373fdd40d3fc562f767242f17fce63ed4314f2df7e3d14a8"
   end
 
   resource "mdurl" do
