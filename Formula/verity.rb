@@ -3,9 +3,9 @@ class Verity < Formula
 
   desc "Deterministic SAST, DAST, and runtime query guard for Model Context Protocol (MCP) servers"
   homepage "https://github.com/JMartynov/verityredteam-free"
-  url "https://files.pythonhosted.org/packages/17/59/95feac058b5c5f78f11b5d8da160f7cff77383dfb41c651eb6296a8afa2c/verity_redteam_core-0.8.4.tar.gz"
-  sha256 "d938b6d2dabf24ca5b7b95000cb85f937bacaf41627efc27ce881632b7b25bb8"
-  version "0.8.4"
+  url "https://files.pythonhosted.org/packages/d1/53/b7cff669609ecffc6dbcf855a01faa48204e6e9eea8727b21a028e0dd35e/verity_redteam_core-0.8.6.tar.gz"
+  sha256 "b46a0ec00d8a2615e92a088e1e8fbe50c9625989b35cdcb09727464e804fa7de"
+  version "0.8.6"
   license "Apache-2.0"
 
   depends_on "libyaml"
@@ -82,13 +82,13 @@ class Verity < Formula
   end
 
   resource "mcp-fingerprints" do
-    url "https://files.pythonhosted.org/packages/f1/42/41babca42379a5eeeb4e67bb5a2ec6ddc8e8e2f355cb0dc7e3fe7ca373c4/mcp_fingerprints-1.6.6.tar.gz"
-    sha256 "7943cc0709862d4ba117c15c0eebdc34dd72e681d2069123360f4bbe91b1ef3b"
+    url "https://files.pythonhosted.org/packages/f8/92/ccaa9ce3b291e40f0f10bfa7c55cf77c7c045f4c3611385a8ba472a01474/mcp_fingerprints-1.6.8.tar.gz"
+    sha256 "73111949d6e50571713fd05d50789452f15c604fe19c73811922160546cba272"
   end
 
   resource "mcp-vulnerabilities" do
-    url "https://files.pythonhosted.org/packages/b3/30/c3611afd5bab57191e1ba6516dee6d5bb0717cd834770fe268814728f4be/mcp_vulnerabilities-1.8.20.tar.gz"
-    sha256 "eb1c142fd714cea3d0b6c9a3a53f1226e538df897b5614cd19e9a2d400b02364"
+    url "https://files.pythonhosted.org/packages/85/57/39ee8e538da4b9dcc3c9d6c6122aa288e2c3fc21551611a9ca58e8f6e4d3/mcp_vulnerabilities-1.8.33.tar.gz"
+    sha256 "fde734df3c2f5d604c4ea3a1bf4c57bb683d9540f5f8dd3696458de9e2b6de1a"
   end
 
   resource "mdurl" do
@@ -136,6 +136,11 @@ class Verity < Formula
     sha256 "edd07a4824c6b40189fb7ac9bc4c52536e9780fbbfbddf6f1e2502c31b068c36"
   end
 
+  resource "ruamel-yaml" do
+    url "https://files.pythonhosted.org/packages/c7/3b/ebda527b56beb90cb7652cb1c7e4f91f48649fbcd8d2eb2fb6e77cd3329b/ruamel_yaml-0.19.1.tar.gz"
+    sha256 "53eb66cd27849eff968ebf8f0bf61f46cdac2da1d1f3576dd4ccee9b25c31993"
+  end
+
   resource "sqlglot" do
     url "https://files.pythonhosted.org/packages/59/fc/65b3afaf423ae0e9a10b1ef682f55fd36704ea9bc9c015f01a39f5527e0c/sqlglot-30.32.0.tar.gz"
     sha256 "9ac4efcd13245e9a2b5909e0d9dd96e1c585cee681b1b4481ae642001839cfc9"
@@ -144,6 +149,11 @@ class Verity < Formula
   resource "tenacity" do
     url "https://files.pythonhosted.org/packages/82/9e/497c1c8ebe5a5b5d1d4a7511aea22c0bb1a97e3170d98abdef0e1b34265a/tenacity-9.2.1.tar.gz"
     sha256 "a606b5c808d0cded4a359d5b9932d867ff2a6a6b64d37350260fd01bbdf83839"
+  end
+
+  resource "tomlkit" do
+    url "https://files.pythonhosted.org/packages/c9/85/4a7c68111c057a6498f5bc721ef93b388b420bb31d7020759f18a5f0c2ec/tomlkit-0.15.3.tar.gz"
+    sha256 "b3c3020ec1a4bd469d12e31fb4da938e7f6ba758cdbec3fd9047db63120eaf81"
   end
 
   resource "typing-extensions" do
